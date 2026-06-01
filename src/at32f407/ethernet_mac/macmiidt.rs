@@ -5,7 +5,7 @@ pub type W = crate::W<MACMIIDT_SPEC>;
 #[doc = "Field `MD` reader - MII data"]
 pub type MD_R = crate::FieldReader<u16>;
 #[doc = "Field `MD` writer - MII data"]
-pub type MD_W<'a, REG> = crate::FieldWriter<'a, REG, 16, u16>;
+pub type MD_W<'a, REG> = crate::FieldWriter<'a, REG, 16, u16, crate::Safe>;
 impl R {
     #[doc = "Bits 0:15 - MII data"]
     #[inline(always)]

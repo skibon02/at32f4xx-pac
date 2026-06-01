@@ -30593,7 +30593,7 @@
               <writeConstraint>
                 <range>
                   <minimum>0</minimum>
-                  <maximum>255</maximum>
+                  <maximum>65535</maximum>
                 </range>
               </writeConstraint>
             </field>
@@ -30738,7 +30738,7 @@
               <writeConstraint>
                 <range>
                   <minimum>0</minimum>
-                  <maximum>255</maximum>
+                  <maximum>65535</maximum>
                 </range>
               </writeConstraint>
             </field>
@@ -30762,7 +30762,7 @@
               <writeConstraint>
                 <range>
                   <minimum>0</minimum>
-                  <maximum>255</maximum>
+                  <maximum>65535</maximum>
                 </range>
               </writeConstraint>
             </field>

@@ -5,7 +5,7 @@ pub type W = crate::W<MACVLT_SPEC>;
 #[doc = "Field `VTI` reader - VLAN tag identifier (for receive frames)"]
 pub type VTI_R = crate::FieldReader<u16>;
 #[doc = "Field `VTI` writer - VLAN tag identifier (for receive frames)"]
-pub type VTI_W<'a, REG> = crate::FieldWriter<'a, REG, 16, u16>;
+pub type VTI_W<'a, REG> = crate::FieldWriter<'a, REG, 16, u16, crate::Safe>;
 #[doc = "Enable 12-bit VLAN tag comparison\n\nValue on reset: 0"]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

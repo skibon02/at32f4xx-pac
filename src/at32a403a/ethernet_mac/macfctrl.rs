@@ -350,7 +350,7 @@ where
 #[doc = "Field `PT` reader - Pass time"]
 pub type PT_R = crate::FieldReader<u16>;
 #[doc = "Field `PT` writer - Pass time"]
-pub type PT_W<'a, REG> = crate::FieldWriter<'a, REG, 16, u16>;
+pub type PT_W<'a, REG> = crate::FieldWriter<'a, REG, 16, u16, crate::Safe>;
 impl R {
     #[doc = "Bit 0 - Flow control busy/back pressure activate"]
     #[inline(always)]
