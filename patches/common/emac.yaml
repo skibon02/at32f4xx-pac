@@ -114,7 +114,7 @@ ETHERNET_MAC:
     DZQP:
       Normal: [0, "Normal operation"]
       DisableZeroQuanta: [1, "Disables the automatic generation of Zero-quanta Pause frame while the flow control signal of the FIFO layer is disabled"]
-    PT: [0, 0xFF]
+    PT: [0, 0xFFFF]
   MACHTH,MACHTL:
     _delete: [HTH,HTL]
   MACMIIADDR:
@@ -138,9 +138,9 @@ ETHERNET_MAC:
     MII: [0, 0x1F]
     PA: [0, 0x1F]
   MACMIIDT:
-    MD: [0, 0xFF]
+    MD: [0, 0xFFFF]
   MACVLT:
-    VTI: [0, 0xFF]
+    VTI: [0, 0xFFFF]
     ETV:
       Normal16bit: [0, "Full 16-bit VLAN tag is used for filtering"]
       Compressed12bit: [1, "12-bit VLAN tag is used for comparison and filtering."]
