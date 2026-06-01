@@ -2,4 +2,4 @@ PWC:
   CTRL:
     VRSEL:
       Enabled: [0, "LDO enabled in deepsleep mode"]
-      Disabled: [1, "LDO disabled in deepsleep mode"]
+      LowPower: [1, "LDO in low-power mode in deepsleep mode"]

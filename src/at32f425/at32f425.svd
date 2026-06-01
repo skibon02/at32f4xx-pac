@@ -63,8 +63,8 @@
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>Disabled</name>
-                  <description>LDO disabled in deepsleep mode</description>
+                  <name>LowPower</name>
+                  <description>LDO in low-power mode in deepsleep mode</description>
                   <value>1</value>
                 </enumeratedValue>
               </enumeratedValues>

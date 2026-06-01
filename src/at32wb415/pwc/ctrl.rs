@@ -8,8 +8,8 @@ pub type W = crate::W<CTRL_SPEC>;
 pub enum VRSEL_A {
     #[doc = "0: LDO enabled in deepsleep mode"]
     Enabled = 0,
-    #[doc = "1: LDO disabled in deepsleep mode"]
-    Disabled = 1,
+    #[doc = "1: LDO in low-power mode in deepsleep mode"]
+    LowPower = 1,
 }
 impl From<VRSEL_A> for bool {
     #[inline(always)]
@@ -25,7 +25,7 @@ impl VRSEL_R {
     pub const fn variant(&self) -> VRSEL_A {
         match self.bits {
             false => VRSEL_A::Enabled,
-            true => VRSEL_A::Disabled,
+            true => VRSEL_A::LowPower,
         }
     }
     #[doc = "LDO enabled in deepsleep mode"]
@@ -33,10 +33,10 @@ impl VRSEL_R {
     pub fn is_enabled(&self) -> bool {
         *self == VRSEL_A::Enabled
     }
-    #[doc = "LDO disabled in deepsleep mode"]
+    #[doc = "LDO in low-power mode in deepsleep mode"]
     #[inline(always)]
-    pub fn is_disabled(&self) -> bool {
-        *self == VRSEL_A::Disabled
+    pub fn is_low_power(&self) -> bool {
+        *self == VRSEL_A::LowPower
     }
 }
 #[doc = "Field `VRSEL` writer - Voltage regulator state select when deepsleep mode"]
@@ -50,10 +50,10 @@ where
     pub fn enabled(self) -> &'a mut crate::W<REG> {
         self.variant(VRSEL_A::Enabled)
     }
-    #[doc = "LDO disabled in deepsleep mode"]
+    #[doc = "LDO in low-power mode in deepsleep mode"]
     #[inline(always)]
-    pub fn disabled(self) -> &'a mut crate::W<REG> {
-        self.variant(VRSEL_A::Disabled)
+    pub fn low_power(self) -> &'a mut crate::W<REG> {
+        self.variant(VRSEL_A::LowPower)
     }
 }
 #[doc = "Low power mode select when Cortex-M4F sleepdeep\n\nValue on reset: 0"]

@@ -44,11 +44,6 @@ CRM:
     LICKSTBLF:
       NotReady: [0, "LICK is not ready"]
       Ready: [1, "LICK is ready"]
-  A*RST,A*RST?:
-    "*":
-      _W1S:
-        Reset: [1, "Reset peripheral"]
-
   A*EN?,A*EN:
     "*":
       Disable: [0, "Disable peripheral clock"]

@@ -57,8 +57,8 @@
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>Disabled</name>
-                  <description>LDO disabled in deepsleep mode</description>
+                  <name>LowPower</name>
+                  <description>LDO in low-power mode in deepsleep mode</description>
                   <value>1</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -1130,80 +1130,54 @@
               <description>IO port A reset</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues>
-                <name>GPIOAW</name>
-                <usage>write</usage>
-                <enumeratedValue>
-                  <name>Reset</name>
-                  <description>Reset peripheral</description>
-                  <value>1</value>
-                </enumeratedValue>
-              </enumeratedValues>
             </field>
             <field>
               <name>GPIOB</name>
               <description>IO port B reset</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
             <field>
               <name>GPIOC</name>
               <description>IO port C reset</description>
               <bitOffset>2</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
             <field>
               <name>GPIOD</name>
               <description>IO port D reset</description>
               <bitOffset>3</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
             <field>
               <name>GPIOF</name>
               <description>IO port F reset</description>
               <bitOffset>5</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
             <field>
               <name>CRC</name>
               <description>CRC reset</description>
               <bitOffset>12</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
             <field>
               <name>DMA1</name>
               <description>DMA1 reset</description>
               <bitOffset>22</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
             <field>
               <name>DMA2</name>
               <description>DMA2 reset</description>
               <bitOffset>24</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
             <field>
               <name>OTGHS</name>
               <description>OTGHS interface reset</description>
               <bitOffset>29</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="GPIOAW"/>
             </field>
           </fields>
         </register>
@@ -1222,16 +1196,6 @@
               <description>OTGFS1 reset</description>
               <bitOffset>7</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues>
-                <name>OTGFS1W</name>
-                <usage>write</usage>
-                <enumeratedValue>
-                  <name>Reset</name>
-                  <description>Reset peripheral</description>
-                  <value>1</value>
-                </enumeratedValue>
-              </enumeratedValues>
             </field>
           </fields>
         </register>
@@ -1250,16 +1214,6 @@
               <description>QSPI1 reset</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues>
-                <name>QSPI1W</name>
-                <usage>write</usage>
-                <enumeratedValue>
-                  <name>Reset</name>
-                  <description>Reset peripheral</description>
-                  <value>1</value>
-                </enumeratedValue>
-              </enumeratedValues>
             </field>
           </fields>
         </register>
@@ -1278,176 +1232,126 @@
               <description>Timer2 reset</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues>
-                <name>TMR2W</name>
-                <usage>write</usage>
-                <enumeratedValue>
-                  <name>Reset</name>
-                  <description>Reset peripheral</description>
-                  <value>1</value>
-                </enumeratedValue>
-              </enumeratedValues>
             </field>
             <field>
               <name>TMR3</name>
               <description>Timer3 reset</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>TMR4</name>
               <description>Timer4 reset</description>
               <bitOffset>2</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>TMR6</name>
               <description>Timer6 reset</description>
               <bitOffset>4</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>TMR7</name>
               <description>Timer7 reset</description>
               <bitOffset>5</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>TMR13</name>
               <description>Timer13 reset</description>
               <bitOffset>7</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>TMR14</name>
               <description>Timer14 reset</description>
               <bitOffset>8</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>WWDT</name>
               <description>Window watchdog reset</description>
               <bitOffset>11</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>SPI2</name>
               <description>SPI2 reset</description>
               <bitOffset>14</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>SPI3</name>
               <description>SPI3 reset</description>
               <bitOffset>15</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>USART2</name>
               <description>USART2 reset</description>
               <bitOffset>17</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>USART3</name>
               <description>USART3 reset</description>
               <bitOffset>18</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>USART4</name>
               <description>USART4 reset</description>
               <bitOffset>19</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>USART5</name>
               <description>USART5 reset</description>
               <bitOffset>20</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>I2C1</name>
               <description>I2C1 reset</description>
               <bitOffset>21</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>I2C2</name>
               <description>I2C2 reset</description>
               <bitOffset>22</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>I2C3</name>
               <description>I2C3 reset</description>
               <bitOffset>23</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>CAN1</name>
               <description>CAN1 reset</description>
               <bitOffset>25</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>PWC</name>
               <description>PWC reset</description>
               <bitOffset>28</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>UART7</name>
               <description>UART7 reset</description>
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
             <field>
               <name>UART8</name>
               <description>UART8 reset</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR2W"/>
             </field>
           </fields>
         </register>
@@ -1466,104 +1370,72 @@
               <description>Timer1 reset</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues>
-                <name>TMR1W</name>
-                <usage>write</usage>
-                <enumeratedValue>
-                  <name>Reset</name>
-                  <description>Reset peripheral</description>
-                  <value>1</value>
-                </enumeratedValue>
-              </enumeratedValues>
             </field>
             <field>
               <name>USART1</name>
               <description>USART1 reset</description>
               <bitOffset>4</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>USART6</name>
               <description>USART6 reset</description>
               <bitOffset>5</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>ADC</name>
               <description>ADC reset</description>
               <bitOffset>8</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>SPI1</name>
               <description>SPI1 reset</description>
               <bitOffset>12</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>SCFG</name>
               <description>SCFG reset</description>
               <bitOffset>14</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>TMR9</name>
               <description>Timer9 reset</description>
               <bitOffset>16</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>TMR10</name>
               <description>Timer10 reset</description>
               <bitOffset>17</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>TMR11</name>
               <description>Timer 11 reset</description>
               <bitOffset>18</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>I2S5</name>
               <description>I2S5 reset</description>
               <bitOffset>20</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>ACC</name>
               <description>ACC reset</description>
               <bitOffset>29</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
             <field>
               <name>OTGHSPHY</name>
               <description>OTGHS phy reset</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
-              <modifiedWriteValues>oneToSet</modifiedWriteValues>
-              <enumeratedValues derivedFrom="TMR1W"/>
             </field>
           </fields>
         </register>
