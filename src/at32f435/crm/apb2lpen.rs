@@ -62,12 +62,12 @@ pub use TMR1_R as TMR8_R;
 pub use TMR1_R as USART1_R;
 #[doc = "Field `USART6` reader - USART6 clock enable during sleep mode"]
 pub use TMR1_R as USART6_R;
-#[doc = "Field `ADC1CPEN` reader - ADC1 clock enable during sleep mode"]
-pub use TMR1_R as ADC1CPEN_R;
-#[doc = "Field `ADC2CPEN` reader - ADC2 clock enable during sleep mode"]
-pub use TMR1_R as ADC2CPEN_R;
-#[doc = "Field `ADC3EN` reader - ADC3 clock enable during sleep mode"]
-pub use TMR1_R as ADC3EN_R;
+#[doc = "Field `ADC1` reader - ADC1 clock enable during sleep mode"]
+pub use TMR1_R as ADC1_R;
+#[doc = "Field `ADC2` reader - ADC2 clock enable during sleep mode"]
+pub use TMR1_R as ADC2_R;
+#[doc = "Field `ADC3` reader - ADC3 clock enable during sleep mode"]
+pub use TMR1_R as ADC3_R;
 #[doc = "Field `SPI1` reader - SPI1 clock enable during sleep mode"]
 pub use TMR1_R as SPI1_R;
 #[doc = "Field `SPI4` reader - SPI4 clock enable during sleep mode"]
@@ -90,12 +90,12 @@ pub use TMR1_W as TMR8_W;
 pub use TMR1_W as USART1_W;
 #[doc = "Field `USART6` writer - USART6 clock enable during sleep mode"]
 pub use TMR1_W as USART6_W;
-#[doc = "Field `ADC1CPEN` writer - ADC1 clock enable during sleep mode"]
-pub use TMR1_W as ADC1CPEN_W;
-#[doc = "Field `ADC2CPEN` writer - ADC2 clock enable during sleep mode"]
-pub use TMR1_W as ADC2CPEN_W;
-#[doc = "Field `ADC3EN` writer - ADC3 clock enable during sleep mode"]
-pub use TMR1_W as ADC3EN_W;
+#[doc = "Field `ADC1` writer - ADC1 clock enable during sleep mode"]
+pub use TMR1_W as ADC1_W;
+#[doc = "Field `ADC2` writer - ADC2 clock enable during sleep mode"]
+pub use TMR1_W as ADC2_W;
+#[doc = "Field `ADC3` writer - ADC3 clock enable during sleep mode"]
+pub use TMR1_W as ADC3_W;
 #[doc = "Field `SPI1` writer - SPI1 clock enable during sleep mode"]
 pub use TMR1_W as SPI1_W;
 #[doc = "Field `SPI4` writer - SPI4 clock enable during sleep mode"]
@@ -135,18 +135,18 @@ impl R {
     }
     #[doc = "Bit 8 - ADC1 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn adc1cpen(&self) -> ADC1CPEN_R {
-        ADC1CPEN_R::new(((self.bits >> 8) & 1) != 0)
+    pub fn adc1(&self) -> ADC1_R {
+        ADC1_R::new(((self.bits >> 8) & 1) != 0)
     }
     #[doc = "Bit 9 - ADC2 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn adc2cpen(&self) -> ADC2CPEN_R {
-        ADC2CPEN_R::new(((self.bits >> 9) & 1) != 0)
+    pub fn adc2(&self) -> ADC2_R {
+        ADC2_R::new(((self.bits >> 9) & 1) != 0)
     }
     #[doc = "Bit 10 - ADC3 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn adc3en(&self) -> ADC3EN_R {
-        ADC3EN_R::new(((self.bits >> 10) & 1) != 0)
+    pub fn adc3(&self) -> ADC3_R {
+        ADC3_R::new(((self.bits >> 10) & 1) != 0)
     }
     #[doc = "Bit 12 - SPI1 clock enable during sleep mode"]
     #[inline(always)]
@@ -196,9 +196,9 @@ impl core::fmt::Debug for R {
             .field("tmr8", &self.tmr8())
             .field("usart1", &self.usart1())
             .field("usart6", &self.usart6())
-            .field("adc1cpen", &self.adc1cpen())
-            .field("adc2cpen", &self.adc2cpen())
-            .field("adc3en", &self.adc3en())
+            .field("adc1", &self.adc1())
+            .field("adc2", &self.adc2())
+            .field("adc3", &self.adc3())
             .field("spi1", &self.spi1())
             .field("spi4", &self.spi4())
             .field("scfg", &self.scfg())
@@ -233,18 +233,18 @@ impl W {
     }
     #[doc = "Bit 8 - ADC1 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn adc1cpen(&mut self) -> ADC1CPEN_W<'_, APB2LPEN_SPEC> {
-        ADC1CPEN_W::new(self, 8)
+    pub fn adc1(&mut self) -> ADC1_W<'_, APB2LPEN_SPEC> {
+        ADC1_W::new(self, 8)
     }
     #[doc = "Bit 9 - ADC2 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn adc2cpen(&mut self) -> ADC2CPEN_W<'_, APB2LPEN_SPEC> {
-        ADC2CPEN_W::new(self, 9)
+    pub fn adc2(&mut self) -> ADC2_W<'_, APB2LPEN_SPEC> {
+        ADC2_W::new(self, 9)
     }
     #[doc = "Bit 10 - ADC3 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn adc3en(&mut self) -> ADC3EN_W<'_, APB2LPEN_SPEC> {
-        ADC3EN_W::new(self, 10)
+    pub fn adc3(&mut self) -> ADC3_W<'_, APB2LPEN_SPEC> {
+        ADC3_W::new(self, 10)
     }
     #[doc = "Bit 12 - SPI1 clock enable during sleep mode"]
     #[inline(always)]

@@ -2281,10 +2281,10 @@
             </field>
             <field>
               <name>HICKCAL</name>
-              <description>High speed internal clock calibration</description>
+              <description>High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY[7: 0] is set as 0x5A</description>
               <bitOffset>8</bitOffset>
               <bitWidth>8</bitWidth>
-              <access>read-only</access>
+              <access>read-write</access>
               <writeConstraint>
                 <range>
                   <minimum>0</minimum>
@@ -2294,7 +2294,7 @@
             </field>
             <field>
               <name>HEXTEN</name>
-              <description>High speed exernal crystal enable</description>
+              <description>High speed external crystal enable</description>
               <bitOffset>16</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -2329,7 +2329,7 @@
             </field>
             <field>
               <name>HEXTSTBL</name>
-              <description>High speed exernal crystal ready flag</description>
+              <description>High speed external crystal ready flag</description>
               <bitOffset>17</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
@@ -2349,7 +2349,7 @@
             </field>
             <field>
               <name>HEXTBYPS</name>
-              <description>High speed exernal crystal bypass</description>
+              <description>High speed external crystal bypass</description>
               <bitOffset>18</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -3563,7 +3563,7 @@
             </field>
             <field>
               <name>EDMA</name>
-              <description>DMA1 clock enable</description>
+              <description>EDMA clock enable</description>
               <bitOffset>21</bitOffset>
               <bitWidth>1</bitWidth>
               <enumeratedValues derivedFrom="GPIOA"/>
@@ -4440,21 +4440,21 @@
               <enumeratedValues derivedFrom="TMR2LPEN"/>
             </field>
             <field>
-              <name>I2C1CPEN</name>
+              <name>I2C1</name>
               <description>I2C1 clock enable during sleep mode</description>
               <bitOffset>21</bitOffset>
               <bitWidth>1</bitWidth>
               <enumeratedValues derivedFrom="TMR2LPEN"/>
             </field>
             <field>
-              <name>I2C2CPEN</name>
+              <name>I2C2</name>
               <description>I2C2 clock enable during sleep mode</description>
               <bitOffset>22</bitOffset>
               <bitWidth>1</bitWidth>
               <enumeratedValues derivedFrom="TMR2LPEN"/>
             </field>
             <field>
-              <name>I2C3CPEN</name>
+              <name>I2C3</name>
               <description>I2C3 clock enable during sleep mode</description>
               <bitOffset>23</bitOffset>
               <bitWidth>1</bitWidth>
@@ -4555,21 +4555,21 @@
               <enumeratedValues derivedFrom="TMR1LPEN"/>
             </field>
             <field>
-              <name>ADC1CPEN</name>
+              <name>ADC1</name>
               <description>ADC1 clock enable during sleep mode</description>
               <bitOffset>8</bitOffset>
               <bitWidth>1</bitWidth>
               <enumeratedValues derivedFrom="TMR1LPEN"/>
             </field>
             <field>
-              <name>ADC2CPEN</name>
+              <name>ADC2</name>
               <description>ADC2 clock enable during sleep mode</description>
               <bitOffset>9</bitOffset>
               <bitWidth>1</bitWidth>
               <enumeratedValues derivedFrom="TMR1LPEN"/>
             </field>
             <field>
-              <name>ADC3EN</name>
+              <name>ADC3</name>
               <description>ADC3 clock enable during sleep mode</description>
               <bitOffset>10</bitOffset>
               <bitWidth>1</bitWidth>

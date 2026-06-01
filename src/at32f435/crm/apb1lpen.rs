@@ -86,12 +86,12 @@ pub use TMR2_R as USART3_R;
 pub use TMR2_R as UART4_R;
 #[doc = "Field `UART5` reader - UART5 clock enable during sleep mode"]
 pub use TMR2_R as UART5_R;
-#[doc = "Field `I2C1CPEN` reader - I2C1 clock enable during sleep mode"]
-pub use TMR2_R as I2C1CPEN_R;
-#[doc = "Field `I2C2CPEN` reader - I2C2 clock enable during sleep mode"]
-pub use TMR2_R as I2C2CPEN_R;
-#[doc = "Field `I2C3CPEN` reader - I2C3 clock enable during sleep mode"]
-pub use TMR2_R as I2C3CPEN_R;
+#[doc = "Field `I2C1` reader - I2C1 clock enable during sleep mode"]
+pub use TMR2_R as I2C1_R;
+#[doc = "Field `I2C2` reader - I2C2 clock enable during sleep mode"]
+pub use TMR2_R as I2C2_R;
+#[doc = "Field `I2C3` reader - I2C3 clock enable during sleep mode"]
+pub use TMR2_R as I2C3_R;
 #[doc = "Field `CAN1` reader - CAN1 clock enable during sleep mode"]
 pub use TMR2_R as CAN1_R;
 #[doc = "Field `CAN2` reader - CAN2 clock enable during sleep mode"]
@@ -134,12 +134,12 @@ pub use TMR2_W as USART3_W;
 pub use TMR2_W as UART4_W;
 #[doc = "Field `UART5` writer - UART5 clock enable during sleep mode"]
 pub use TMR2_W as UART5_W;
-#[doc = "Field `I2C1CPEN` writer - I2C1 clock enable during sleep mode"]
-pub use TMR2_W as I2C1CPEN_W;
-#[doc = "Field `I2C2CPEN` writer - I2C2 clock enable during sleep mode"]
-pub use TMR2_W as I2C2CPEN_W;
-#[doc = "Field `I2C3CPEN` writer - I2C3 clock enable during sleep mode"]
-pub use TMR2_W as I2C3CPEN_W;
+#[doc = "Field `I2C1` writer - I2C1 clock enable during sleep mode"]
+pub use TMR2_W as I2C1_W;
+#[doc = "Field `I2C2` writer - I2C2 clock enable during sleep mode"]
+pub use TMR2_W as I2C2_W;
+#[doc = "Field `I2C3` writer - I2C3 clock enable during sleep mode"]
+pub use TMR2_W as I2C3_W;
 #[doc = "Field `CAN1` writer - CAN1 clock enable during sleep mode"]
 pub use TMR2_W as CAN1_W;
 #[doc = "Field `CAN2` writer - CAN2 clock enable during sleep mode"]
@@ -235,18 +235,18 @@ impl R {
     }
     #[doc = "Bit 21 - I2C1 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn i2c1cpen(&self) -> I2C1CPEN_R {
-        I2C1CPEN_R::new(((self.bits >> 21) & 1) != 0)
+    pub fn i2c1(&self) -> I2C1_R {
+        I2C1_R::new(((self.bits >> 21) & 1) != 0)
     }
     #[doc = "Bit 22 - I2C2 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn i2c2cpen(&self) -> I2C2CPEN_R {
-        I2C2CPEN_R::new(((self.bits >> 22) & 1) != 0)
+    pub fn i2c2(&self) -> I2C2_R {
+        I2C2_R::new(((self.bits >> 22) & 1) != 0)
     }
     #[doc = "Bit 23 - I2C3 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn i2c3cpen(&self) -> I2C3CPEN_R {
-        I2C3CPEN_R::new(((self.bits >> 23) & 1) != 0)
+    pub fn i2c3(&self) -> I2C3_R {
+        I2C3_R::new(((self.bits >> 23) & 1) != 0)
     }
     #[doc = "Bit 25 - CAN1 clock enable during sleep mode"]
     #[inline(always)]
@@ -298,9 +298,9 @@ impl core::fmt::Debug for R {
             .field("usart3", &self.usart3())
             .field("uart4", &self.uart4())
             .field("uart5", &self.uart5())
-            .field("i2c1cpen", &self.i2c1cpen())
-            .field("i2c2cpen", &self.i2c2cpen())
-            .field("i2c3cpen", &self.i2c3cpen())
+            .field("i2c1", &self.i2c1())
+            .field("i2c2", &self.i2c2())
+            .field("i2c3", &self.i2c3())
             .field("can1", &self.can1())
             .field("can2", &self.can2())
             .field("pwc", &self.pwc())
@@ -393,18 +393,18 @@ impl W {
     }
     #[doc = "Bit 21 - I2C1 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn i2c1cpen(&mut self) -> I2C1CPEN_W<'_, APB1LPEN_SPEC> {
-        I2C1CPEN_W::new(self, 21)
+    pub fn i2c1(&mut self) -> I2C1_W<'_, APB1LPEN_SPEC> {
+        I2C1_W::new(self, 21)
     }
     #[doc = "Bit 22 - I2C2 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn i2c2cpen(&mut self) -> I2C2CPEN_W<'_, APB1LPEN_SPEC> {
-        I2C2CPEN_W::new(self, 22)
+    pub fn i2c2(&mut self) -> I2C2_W<'_, APB1LPEN_SPEC> {
+        I2C2_W::new(self, 22)
     }
     #[doc = "Bit 23 - I2C3 clock enable during sleep mode"]
     #[inline(always)]
-    pub fn i2c3cpen(&mut self) -> I2C3CPEN_W<'_, APB1LPEN_SPEC> {
-        I2C3CPEN_W::new(self, 23)
+    pub fn i2c3(&mut self) -> I2C3_W<'_, APB1LPEN_SPEC> {
+        I2C3_W::new(self, 23)
     }
     #[doc = "Bit 25 - CAN1 clock enable during sleep mode"]
     #[inline(always)]

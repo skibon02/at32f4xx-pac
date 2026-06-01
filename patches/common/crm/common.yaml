@@ -1,5 +1,15 @@
 CRM:
   CTRL:
+    _modify:
+      HICKCAL:
+        description: "High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY[7: 0] is set as 0x5A"
+        access: "read-write"
+      HEXTEN:
+        description: "High speed external crystal enable"
+      HEXTSTBL:
+        description: "High speed external crystal ready flag"
+      HEXTBYPS:
+        description: "High speed external crystal bypass"
     HICKEN:
       _read:
         Disabled: [0, "High speed internal clock is disabled"]
@@ -11,9 +21,6 @@ CRM:
       _read:
         NotReady: [0, "Not ready"]
         Ready: [1, "Ready"]
-      HICKCAL:
-        description: "High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY[7: 0] is set as 0x5A"
-        access: "read-write"
     HICKCAL: [0, 0xFF]
     HEXTEN:
       _read:

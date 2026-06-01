@@ -1036,10 +1036,10 @@
             </field>
             <field>
               <name>HICKCAL</name>
-              <description>High speed internal clock calibration</description>
+              <description>High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY[7: 0] is set as 0x5A</description>
               <bitOffset>8</bitOffset>
               <bitWidth>8</bitWidth>
-              <access>read-only</access>
+              <access>read-write</access>
               <writeConstraint>
                 <range>
                   <minimum>0</minimum>
@@ -1049,7 +1049,7 @@
             </field>
             <field>
               <name>HEXTEN</name>
-              <description>High speed exernal crystal enable</description>
+              <description>High speed external crystal enable</description>
               <bitOffset>16</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -1084,7 +1084,7 @@
             </field>
             <field>
               <name>HEXTSTBL</name>
-              <description>High speed exernal crystal ready flag</description>
+              <description>High speed external crystal ready flag</description>
               <bitOffset>17</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
@@ -1104,7 +1104,7 @@
             </field>
             <field>
               <name>HEXTBYPS</name>
-              <description>High speed exernal crystal bypass</description>
+              <description>High speed external crystal bypass</description>
               <bitOffset>18</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>

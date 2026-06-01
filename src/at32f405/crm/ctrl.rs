@@ -112,9 +112,11 @@ impl HICKSTBL_R {
 pub type HICKTRIM_R = crate::FieldReader;
 #[doc = "Field `HICKTRIM` writer - High speed internal clock trimming"]
 pub type HICKTRIM_W<'a, REG> = crate::FieldWriter<'a, REG, 6, u8, crate::Safe>;
-#[doc = "Field `HICKCAL` reader - High speed internal clock calibration"]
+#[doc = "Field `HICKCAL` reader - High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY\\[7: 0\\] is set as 0x5A"]
 pub type HICKCAL_R = crate::FieldReader;
-#[doc = "High speed exernal crystal enable\n\nValue on reset: 0"]
+#[doc = "Field `HICKCAL` writer - High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY\\[7: 0\\] is set as 0x5A"]
+pub type HICKCAL_W<'a, REG> = crate::FieldWriter<'a, REG, 8, u8, crate::Safe>;
+#[doc = "High speed external crystal enable\n\nValue on reset: 0"]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Hextenr {
@@ -129,7 +131,7 @@ impl From<Hextenr> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HEXTEN` reader - High speed exernal crystal enable"]
+#[doc = "Field `HEXTEN` reader - High speed external crystal enable"]
 pub type HEXTEN_R = crate::BitReader<Hextenr>;
 impl HEXTEN_R {
     #[doc = "Get enumerated values variant"]
@@ -151,7 +153,7 @@ impl HEXTEN_R {
         *self == Hextenr::Enabled
     }
 }
-#[doc = "High speed exernal crystal enable\n\nValue on reset: 0"]
+#[doc = "High speed external crystal enable\n\nValue on reset: 0"]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum HextenwWO {
@@ -166,7 +168,7 @@ impl From<HextenwWO> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HEXTEN` writer - High speed exernal crystal enable"]
+#[doc = "Field `HEXTEN` writer - High speed external crystal enable"]
 pub type HEXTEN_W<'a, REG> = crate::BitWriter<'a, REG, HextenwWO>;
 impl<'a, REG> HEXTEN_W<'a, REG>
 where
@@ -183,7 +185,7 @@ where
         self.variant(HextenwWO::Enable)
     }
 }
-#[doc = "High speed exernal crystal ready flag\n\nValue on reset: 0"]
+#[doc = "High speed external crystal ready flag\n\nValue on reset: 0"]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum HEXTSTBLR_A {
@@ -198,7 +200,7 @@ impl From<HEXTSTBLR_A> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HEXTSTBL` reader - High speed exernal crystal ready flag"]
+#[doc = "Field `HEXTSTBL` reader - High speed external crystal ready flag"]
 pub type HEXTSTBL_R = crate::BitReader<HEXTSTBLR_A>;
 impl HEXTSTBL_R {
     #[doc = "Get enumerated values variant"]
@@ -220,7 +222,7 @@ impl HEXTSTBL_R {
         *self == HEXTSTBLR_A::Ready
     }
 }
-#[doc = "High speed exernal crystal bypass\n\nValue on reset: 0"]
+#[doc = "High speed external crystal bypass\n\nValue on reset: 0"]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Hextbypsr {
@@ -235,7 +237,7 @@ impl From<Hextbypsr> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HEXTBYPS` reader - High speed exernal crystal bypass"]
+#[doc = "Field `HEXTBYPS` reader - High speed external crystal bypass"]
 pub type HEXTBYPS_R = crate::BitReader<Hextbypsr>;
 impl HEXTBYPS_R {
     #[doc = "Get enumerated values variant"]
@@ -257,7 +259,7 @@ impl HEXTBYPS_R {
         *self == Hextbypsr::Enabled
     }
 }
-#[doc = "High speed exernal crystal bypass\n\nValue on reset: 0"]
+#[doc = "High speed external crystal bypass\n\nValue on reset: 0"]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum HextbypswWO {
@@ -272,7 +274,7 @@ impl From<HextbypswWO> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HEXTBYPS` writer - High speed exernal crystal bypass"]
+#[doc = "Field `HEXTBYPS` writer - High speed external crystal bypass"]
 pub type HEXTBYPS_W<'a, REG> = crate::BitWriter<'a, REG, HextbypswWO>;
 impl<'a, REG> HEXTBYPS_W<'a, REG>
 where
@@ -482,22 +484,22 @@ impl R {
     pub fn hicktrim(&self) -> HICKTRIM_R {
         HICKTRIM_R::new(((self.bits >> 2) & 0x3f) as u8)
     }
-    #[doc = "Bits 8:15 - High speed internal clock calibration"]
+    #[doc = "Bits 8:15 - High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY\\[7: 0\\] is set as 0x5A"]
     #[inline(always)]
     pub fn hickcal(&self) -> HICKCAL_R {
         HICKCAL_R::new(((self.bits >> 8) & 0xff) as u8)
     }
-    #[doc = "Bit 16 - High speed exernal crystal enable"]
+    #[doc = "Bit 16 - High speed external crystal enable"]
     #[inline(always)]
     pub fn hexten(&self) -> HEXTEN_R {
         HEXTEN_R::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bit 17 - High speed exernal crystal ready flag"]
+    #[doc = "Bit 17 - High speed external crystal ready flag"]
     #[inline(always)]
     pub fn hextstbl(&self) -> HEXTSTBL_R {
         HEXTSTBL_R::new(((self.bits >> 17) & 1) != 0)
     }
-    #[doc = "Bit 18 - High speed exernal crystal bypass"]
+    #[doc = "Bit 18 - High speed external crystal bypass"]
     #[inline(always)]
     pub fn hextbyps(&self) -> HEXTBYPS_R {
         HEXTBYPS_R::new(((self.bits >> 18) & 1) != 0)
@@ -551,12 +553,17 @@ impl W {
     pub fn hicktrim(&mut self) -> HICKTRIM_W<'_, CTRL_SPEC> {
         HICKTRIM_W::new(self, 2)
     }
-    #[doc = "Bit 16 - High speed exernal crystal enable"]
+    #[doc = "Bits 8:15 - High speed internal clock calibration. Note: This bit can be written only if the HICKCAL_KEY\\[7: 0\\] is set as 0x5A"]
+    #[inline(always)]
+    pub fn hickcal(&mut self) -> HICKCAL_W<'_, CTRL_SPEC> {
+        HICKCAL_W::new(self, 8)
+    }
+    #[doc = "Bit 16 - High speed external crystal enable"]
     #[inline(always)]
     pub fn hexten(&mut self) -> HEXTEN_W<'_, CTRL_SPEC> {
         HEXTEN_W::new(self, 16)
     }
-    #[doc = "Bit 18 - High speed exernal crystal bypass"]
+    #[doc = "Bit 18 - High speed external crystal bypass"]
     #[inline(always)]
     pub fn hextbyps(&mut self) -> HEXTBYPS_W<'_, CTRL_SPEC> {
         HEXTBYPS_W::new(self, 18)

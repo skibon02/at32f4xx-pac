@@ -88,6 +88,26 @@ TMR5_RMP:
       ErtcWakeup: [3, "ERTC wakeup interrupt"]
 
 CRM:
+  AHBEN1:
+    _modify:
+      EDMA:
+        description: "EDMA clock enable"
+  APB1LPEN:
+    _modify:
+      I2C1CPEN:
+        name: I2C1
+      I2C2CPEN:
+        name: I2C2
+      I2C3CPEN:
+        name: I2C3
+  APB2LPEN:
+    _modify:
+      ADC1CPEN:
+        name: ADC1
+      ADC2CPEN:
+        name: ADC2
+      ADC3EN:
+        name: ADC3
   CFG:
     CLKOUT1_SEL:
       HICK: [0, "HICK clock selected as CLKOUT1"]

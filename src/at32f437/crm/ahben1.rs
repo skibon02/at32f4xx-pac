@@ -72,7 +72,7 @@ pub use GPIOA_R as GPIOG_R;
 pub use GPIOA_R as GPIOH_R;
 #[doc = "Field `CRC` reader - CRC clock enable"]
 pub use GPIOA_R as CRC_R;
-#[doc = "Field `EDMA` reader - DMA1 clock enable"]
+#[doc = "Field `EDMA` reader - EDMA clock enable"]
 pub use GPIOA_R as EDMA_R;
 #[doc = "Field `DMA1` reader - DMA1 clock enable"]
 pub use GPIOA_R as DMA1_R;
@@ -104,7 +104,7 @@ pub use GPIOA_W as GPIOG_W;
 pub use GPIOA_W as GPIOH_W;
 #[doc = "Field `CRC` writer - CRC clock enable"]
 pub use GPIOA_W as CRC_W;
-#[doc = "Field `EDMA` writer - DMA1 clock enable"]
+#[doc = "Field `EDMA` writer - EDMA clock enable"]
 pub use GPIOA_W as EDMA_W;
 #[doc = "Field `DMA1` writer - DMA1 clock enable"]
 pub use GPIOA_W as DMA1_W;
@@ -166,7 +166,7 @@ impl R {
     pub fn crc(&self) -> CRC_R {
         CRC_R::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bit 21 - DMA1 clock enable"]
+    #[doc = "Bit 21 - EDMA clock enable"]
     #[inline(always)]
     pub fn edma(&self) -> EDMA_R {
         EDMA_R::new(((self.bits >> 21) & 1) != 0)
@@ -276,7 +276,7 @@ impl W {
     pub fn crc(&mut self) -> CRC_W<'_, AHBEN1_SPEC> {
         CRC_W::new(self, 12)
     }
-    #[doc = "Bit 21 - DMA1 clock enable"]
+    #[doc = "Bit 21 - EDMA clock enable"]
     #[inline(always)]
     pub fn edma(&mut self) -> EDMA_W<'_, AHBEN1_SPEC> {
         EDMA_W::new(self, 21)
