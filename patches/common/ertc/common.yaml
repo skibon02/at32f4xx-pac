@@ -150,7 +150,7 @@ ERTC:
       NoMask: [0, "Date/week day is not masked"]
       Mask: [1, "Alarm clock doesn't care about date/week day"]
   ALASBS:
-    SBS: [0, 0x7F]
+    SBS: [0, 0x7FFF]
     SBSMSK: [0, 0xF]
   SBS:
     SBS: [0, 0xFFFF]
@@ -193,7 +193,7 @@ ERTC:
       Saturday: [6, "Saturday"]
       Sunday: [7, "Sunday"]
   TSSBS:
-    SBS: [0, 0xFF]
+    SBS: [0, 0xFFFF]
   SCAL:
     ADD:
       None: [0, "No effect"]
@@ -204,7 +204,7 @@ ERTC:
     CAL16:
       None: [0, "No effect"]
       Period16Seconds: [1, "16-second calibration"]
-    DEC: [0, 0x1F]
+    DEC: [0, 0x1FF]
   TAMP:
     OUTTYPE:
       OpenDrain: [0, "Open-drain"]

@@ -5,7 +5,7 @@ pub type W = crate::W<SCAL_SPEC>;
 #[doc = "Field `DEC` reader - Decrease ERTC clock"]
 pub type DEC_R = crate::FieldReader<u16>;
 #[doc = "Field `DEC` writer - Decrease ERTC clock"]
-pub type DEC_W<'a, REG> = crate::FieldWriter<'a, REG, 9, u16>;
+pub type DEC_W<'a, REG> = crate::FieldWriter<'a, REG, 9, u16, crate::Safe>;
 #[doc = "16 second calibration period\n\nValue on reset: 0"]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
