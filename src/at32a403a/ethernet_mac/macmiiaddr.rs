@@ -75,10 +75,10 @@ where
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum MW_A {
-    #[doc = "0: Write operation"]
-    Write = 0,
-    #[doc = "1: Read operation"]
-    Read = 1,
+    #[doc = "0: Read operation"]
+    Read = 0,
+    #[doc = "1: Write operation"]
+    Write = 1,
 }
 impl From<MW_A> for bool {
     #[inline(always)]
@@ -93,19 +93,19 @@ impl MW_R {
     #[inline(always)]
     pub const fn variant(&self) -> MW_A {
         match self.bits {
-            false => MW_A::Write,
-            true => MW_A::Read,
+            false => MW_A::Read,
+            true => MW_A::Write,
         }
-    }
-    #[doc = "Write operation"]
-    #[inline(always)]
-    pub fn is_write(&self) -> bool {
-        *self == MW_A::Write
     }
     #[doc = "Read operation"]
     #[inline(always)]
     pub fn is_read(&self) -> bool {
         *self == MW_A::Read
+    }
+    #[doc = "Write operation"]
+    #[inline(always)]
+    pub fn is_write(&self) -> bool {
+        *self == MW_A::Write
     }
 }
 #[doc = "Field `MW` writer - MII write"]
@@ -114,15 +114,15 @@ impl<'a, REG> MW_W<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Write operation"]
-    #[inline(always)]
-    pub fn write(self) -> &'a mut crate::W<REG> {
-        self.variant(MW_A::Write)
-    }
     #[doc = "Read operation"]
     #[inline(always)]
     pub fn read(self) -> &'a mut crate::W<REG> {
         self.variant(MW_A::Read)
+    }
+    #[doc = "Write operation"]
+    #[inline(always)]
+    pub fn write(self) -> &'a mut crate::W<REG> {
+        self.variant(MW_A::Write)
     }
 }
 #[doc = "Clock range\n\nValue on reset: 0"]

@@ -126,8 +126,8 @@ ETHERNET_MAC:
       CsrFreq150_250: [4, "CSR clock frequency is 150-250 MHz and MDC clock frequency is CSR/102 MHz"]
       CsrFreq250_288: [5, "CSR clock frequency is 250-288 MHz and MDC clock frequency is CSR/124 MHz"]
     MW:
-      Write: [0, "Write operation"]
-      Read: [1, "Read operation"]
+      Read: [0, "Read operation"]
+      Write: [1, "Write operation"]
     MB:
       _read:
         NoBusy: [0, "The MII is not busy, new operation can be started"]

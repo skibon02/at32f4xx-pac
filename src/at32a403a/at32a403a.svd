@@ -30500,13 +30500,13 @@
               <enumeratedValues>
                 <name>MW</name>
                 <enumeratedValue>
-                  <name>Write</name>
-                  <description>Write operation</description>
+                  <name>Read</name>
+                  <description>Read operation</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>Read</name>
-                  <description>Read operation</description>
+                  <name>Write</name>
+                  <description>Write operation</description>
                   <value>1</value>
                 </enumeratedValue>
               </enumeratedValues>
